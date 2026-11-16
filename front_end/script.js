@@ -202,6 +202,346 @@ const buildings = [
     [1606, 857],
     [1610, 758]
     ]
+  },
+
+  {
+      id: "52",
+      name: "Mebane Hall",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"},
+        { id: "3", label: "Floor 3"},
+        { id: "4", label: "Floor 4"},
+      ],
+      corners: [
+        [1940, 1151],
+        [1940, 1291],
+        [1742, 1289],
+        [1749, 1149]
+      ]
+  },
+
+  {
+      id: "63",
+      name: "CHHS",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"},
+        { id: "3", label: "Floor 3"},
+        { id: "4", label: "Floor 4"}
+      ],
+      corners: [
+        [1942, 1356],
+        [1946, 1472],
+        [1743, 1478],
+        [1726, 1525],
+        [1618, 1527],
+        [1621, 1345]
+      ]
+  },
+
+  {
+      id: "12",
+      name: "Smith",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1708, 1822],
+        [1706, 1978],
+        [1580, 1970],
+        [1579, 1928],
+        [1497, 1931],
+        [1502, 1802]
+      ]
+  },
+
+  {
+      id: "42",
+      name: "Cameron Hall",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1940, 1856],
+        [1939, 2075],
+        [1779, 2077],
+        [1783, 1855]
+      ]
+  },
+
+  {
+      id: "20",
+      name: "McEniry",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"},
+        { id: "3", label: "Floor 3"},
+        { id: "4", label: "Floor 4"}
+      ],
+      corners: [
+      [1780, 2108],
+      [1772, 2317],
+      [1585, 2315],
+      [1586, 2199],
+      [1668, 2196],
+      [1664, 2110]
+    ]
+  },
+
+  {
+      id: "35",
+      name: "Friday",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"},
+        { id: "3", label: "Floor 3"}
+      ],
+      corners: [
+        [1525, 2203],
+        [1525, 2355],
+        [1346, 2361],
+        [1351, 2193]
+      ]
+  },
+
+  {
+      id: "45",
+      name: "Fretwell",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"},
+        { id: "3", label: "Floor 3"},
+        { id: "4", label: "Floor 4"}
+      ],
+      corners: [
+      [1490, 2408],
+      [1425, 2539],
+      [1370, 2657],
+      [1288, 2661],
+      [1290, 2402]
+    ]
+  },
+
+  {
+      id: "1",
+      name: "Kennedy",
+      floors: [
+        { id: "G", label: "Ground Floor"}
+      ],
+      corners: [
+        [1387, 1975],
+        [1387, 2085],
+        [1280, 2082],
+        [1280, 1969]
+      ]
+  },
+
+  {
+      id: "48",
+      name: "Cato Hall",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"},
+        { id: "3", label: "Floor 3"}
+      ],
+      corners: [
+      [1222, 2554],
+      [1220, 2627],
+      [1089, 2627],
+      [1093, 2554]
+    ]
+  },
+
+  {
+      id: "41",
+      name: "Storrs",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1034, 2373],
+        [1016, 2585],
+        [775, 2552],
+        [779, 2373]
+      ]
+  },
+
+  {
+      id: "51",
+      name: "Robinson Hall",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"},
+        { id: "3", label: "Floor 3"}
+      ],
+      corners: [
+        [772, 2192],
+        [770, 2359],
+        [512, 2363],
+        [519, 2175]
+      ]
+  },
+
+  {
+      id: "19",
+      name: "Rowe",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [955, 1974],
+        [949, 2170],
+        [762, 2167],
+        [765, 1972]
+      ]
+  },
+
+  {
+      id: "36",
+      name: "Reese",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [962, 1556],
+        [957, 1667],
+        [891, 1667],
+        [895, 1555]
+      ]
+  },
+
+  {
+      id: "87",
+      name: "Johnson Band Center",
+      floors: [
+        { id: "G", label: "Ground Floor"}
+      ],
+      corners: [
+        [766, 2537],
+        [765, 2602],
+        [673, 2603],
+        [674, 2532]
+      ]
+  },
+
+  {
+      id: "97",
+      name: "Klein Hall",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"},
+        { id: "3", label: "Floor 3"}
+      ],
+      corners: [
+        [2147, 2161],
+        [2148, 2217],
+        [2246, 2215],
+        [2243, 2280],
+        [2154, 2278],
+        [2150, 2381],
+        [2073, 2384],
+        [2069, 2165]
+      ]
+  },
+
+  {
+      id: "39",
+      name: "Auxiliary Services Building",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1937, 2107],
+        [1934, 2181],
+        [1814, 2180],
+        [1818, 2106]
+      ]
+  },
+
+  {
+      id: "2",
+      name: "Macy",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1304, 2129],
+        [1298, 2183],
+        [1177, 2183],
+        [1178, 2125]
+      ]
+  },
+
+  {
+      id: "16",
+      name: "Barnard",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1302, 2185],
+        [1300, 2306],
+        [1212, 2305],
+        [1214, 2262],
+        [1248, 2261],
+        [1250, 2185]
+      ]
+  },
+
+  {
+      id: "8",
+      name: "Denny",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1211, 2254],
+        [1209, 2356],
+        [1082, 2356],
+        [1085, 2252]
+      ]
+  },
+
+  {
+      id: "9",
+      name: "Garinger",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1082, 2258],
+        [1081, 2302],
+        [997, 2301],
+        [999, 2179],
+        [1050, 2181],
+        [1051, 2257]
+      ]
+  },
+
+  {
+      id: "10",
+      name: "Winningham",
+      floors: [
+        { id: "G", label: "Ground Floor"},
+        { id: "2", label: "Floor 2"}
+      ],
+      corners: [
+        [1125, 2126],
+        [1125, 2180],
+        [996, 2178],
+        [996, 2123]
+      ]
   }
 
 ];
