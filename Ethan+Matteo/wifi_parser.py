@@ -21,11 +21,13 @@ def get_windowed_counts(df, window_size="10min"):
     df_unique = df.set_index("timestamp").groupby("AP").resample(window_size)["client"].nunique()
     return df_unique
 
-df = clean_table("2014_01.csv")
-windowed = get_windowed_counts(df)
+if __name__ == "__main__":
+    # Only runs when this file is run directly, not when another file imports it
+    df = clean_table("2014_01.csv")
+    windowed = get_windowed_counts(df)
 
-# shows repeating connection at regular interval
-# print(windowed.loc["Bldg44AP10"].head(20))
+    # shows repeating connection at regular interval
+    # print(windowed.loc["Bldg44AP10"].head(20))
 
-# shows same mac address repeatedly reconnecting
-# print(df[df["AP"] == "Bldg44AP10"].head(30))
+    # shows same mac address repeatedly reconnecting
+    # print(df[df["AP"] == "Bldg44AP10"].head(30))

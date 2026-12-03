@@ -1,1 +1,8 @@
-2014_01.csv
+.venv/
+__pycache__/
+.DS_Store
+data/*.csv
+data_synthetic/
+outputs/
+outputs_simulated/
+!data/Occupancy_Estimation.csv
